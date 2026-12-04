@@ -3,7 +3,7 @@ markdown
 
 \# Causal-Poset Research Portfolio (Version 49.0)
 
-[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.24844085)
+[(https://doi.org/10.5281/zenodo.24844085)]
 
 \### Theoretical Foundations, Nine Directed Disclosures & C99 Empirical Verification Suite
 
