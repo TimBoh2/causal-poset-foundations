@@ -153,7 +153,7 @@ Any referee, evaluator, or student can independently re-verify the portfolio's n
 
 \# Clone the repository
 
-git clone https://github.com/\TimBoh2/causal-poset-portfolio.git
+git clone https://github.com/TimBoh2/causal-poset-portfolio.git
 
 cd causal-poset-portfolio/code
 
