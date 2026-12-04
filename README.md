@@ -233,6 +233,4 @@ gcc -std=c99 -Wall -Wextra -O3 poisson\_sprinkling.c -lm -o poisson\_sim
 
 | \*\*Target L1.K16\*\* | Unimodular volume conjugacy, bare vacuum loop tearing, $10^{-122}\\ell\_0^{-2}$ dark energy scaling | Dark Energy Theorists, Quantum Vacuum, Survey Observers | \`Directed Disclosure Target L1\_K16.pdf\` |
 
-Use code with caution.
-
 | Target L1.K13 | 1D chromoelectric string collimation, Wilson area law, dynamical glueball mass gap ($\\Delta m > 0$) | Lattice QCD, Non-Perturbative Gauge Groups, Clay Prize | Directed Disclosure Target L1\_K13.pdf |
