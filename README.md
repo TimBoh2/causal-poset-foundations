@@ -27,43 +27,25 @@ markdown
 
 1\. TARGET PURPOSE & OPERATIONAL SCOPE:
 
-   Formal open-access release suite of the Causal-Poset Research Portfolio (v49.0), 
-
-   providing a unified mathematical, observational, and computational resolution to 
-
-   nine core bottlenecks in fundamental physics.
+   Formal open-access release suite of the Causal-Poset Research Portfolio (v49.0), providing a unified mathematical, observational, and computational resolution to nine core bottlenecks in fundamental physics.
 
 2\. EPISTEMIC STATUS:
 
    \[INSTITUTIONALLY RATIFIED\] \[CONDITIONALLY RESOLVED ON DECLARED ANCHORS\]
 
-   - Governed by the axiomatic primitives of the Causal-Poset Framework: Anchor T1 
+   - Governed by the axiomatic primitives of the Causal-Poset Framework: Anchor T1 (Relational Access Scaling), Target L-1 (Lorentzian Poisson Sprinkling), Target L-2 (Dynamic Capacity Tearing), Target L-5 (Alexandrov Diamond Geometry), and Target L1.K10 (Discrete Causal Dirac Operator).
 
-     (Relational Access Scaling), Target L-1 (Lorentzian Poisson Sprinkling), Target L-2 
-
-     (Dynamic Capacity Tearing), Target L-5 (Alexandrov Diamond Geometry), and Target L1.K10 
-
-     (Discrete Causal Dirac Operator).
-
-   - Continuum limits (ℓ\_0 -> 0) and Universal Non-Signaling (O\_4) remain quarantined 
-
-     as \[OPEN\] under Pillar 1A.
+   - Continuum limits (ℓ\_0 -> 0) and Universal Non-Signaling (O\_4) remain quarantined as \[OPEN\] under Pillar 1A.
 
 3\. PROHIBITED SCOPE & ANTI-LAUNDERING BOUNDARIES:
 
-   - This repository is strictly restricted to theoretical physics, relativistic 
+   - This repository is strictly restricted to theoretical physics, relativistic astrophysics, quantum information, non-commutative geometry, and scientific computing.
 
-     astrophysics, quantum information, non-commutative geometry, and scientific computing.
-
-   - ZERO claims of cross-domain biological, cognitive, or macroeconomic ontology. All 
-
-     analogical mappings outside physical science are strictly quarantined.
+   - ZERO claims of cross-domain biological, cognitive, or macroeconomic ontology. All analogical mappings outside physical science are strictly quarantined.
 
 4\. FALSIFICATION PLEDGE:
 
-   - Every theorem and numerical claim in this portfolio is pre-registered with an 
-
-     unambiguous, reproducible empirical failure gate.
+   - Every theorem and numerical claim in this portfolio is pre-registered with an unambiguous, reproducible empirical failure gate.
 
 \========================================================================================
 
